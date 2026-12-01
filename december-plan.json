@@ -1,0 +1,2061 @@
+{
+  "month": "2026-12",
+  "status": "confirmed",
+  "kind": "simulation",
+  "openingBalance": 3034195,
+  "closingBalance": 5113827,
+  "mainReturnFraction": 0.5,
+  "closedDates": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-31"
+  ],
+  "days": [
+    {
+      "date": "2026-12-01",
+      "net": 181262,
+      "wins": 7,
+      "losses": 5,
+      "panes": 2,
+      "cap": 18205,
+      "balOpen": 3034195,
+      "balClose": 3215457,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:02",
+          "exit": "09:28",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 25998,
+          "balAfter": 3060193
+        },
+        {
+          "entry": "10:17",
+          "exit": "10:44",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": -17910,
+          "balAfter": 3042283
+        },
+        {
+          "entry": "11:23",
+          "exit": "11:34",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 16419,
+          "balAfter": 3058702
+        },
+        {
+          "entry": "12:41",
+          "exit": "13:03",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 39224,
+          "balAfter": 3097926
+        },
+        {
+          "entry": "13:52",
+          "exit": "14:19",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -6681,
+          "balAfter": 3091245
+        },
+        {
+          "entry": "15:01",
+          "exit": "15:27",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 41961,
+          "balAfter": 3133206
+        },
+        {
+          "entry": "16:14",
+          "exit": "16:33",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -10088,
+          "balAfter": 3123118
+        },
+        {
+          "entry": "17:29",
+          "exit": "17:52",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 37856,
+          "balAfter": 3160974
+        },
+        {
+          "entry": "18:35",
+          "exit": "18:58",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -15333,
+          "balAfter": 3145641
+        },
+        {
+          "entry": "19:48",
+          "exit": "20:08",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 41505,
+          "balAfter": 3187146
+        },
+        {
+          "entry": "21:06",
+          "exit": "21:19",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 44241,
+          "balAfter": 3231387
+        },
+        {
+          "entry": "22:16",
+          "exit": "22:25",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -15930,
+          "balAfter": 3215457
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "net": 222135,
+      "wins": 8,
+      "losses": 2,
+      "panes": 2,
+      "cap": 19292,
+      "balOpen": 3215457,
+      "balClose": 3437592,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:04",
+          "exit": "09:22",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 25046,
+          "balAfter": 3240503
+        },
+        {
+          "entry": "10:32",
+          "exit": "10:50",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 46753,
+          "balAfter": 3287256
+        },
+        {
+          "entry": "12:02",
+          "exit": "12:13",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 25046,
+          "balAfter": 3312302
+        },
+        {
+          "entry": "13:29",
+          "exit": "13:41",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": -5592,
+          "balAfter": 3306710
+        },
+        {
+          "entry": "14:54",
+          "exit": "15:15",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 29499,
+          "balAfter": 3336209
+        },
+        {
+          "entry": "16:25",
+          "exit": "16:37",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 43970,
+          "balAfter": 3380179
+        },
+        {
+          "entry": "17:54",
+          "exit": "18:10",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 41744,
+          "balAfter": 3421923
+        },
+        {
+          "entry": "19:18",
+          "exit": "19:26",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 8905,
+          "balAfter": 3430828
+        },
+        {
+          "entry": "20:48",
+          "exit": "21:16",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 17254,
+          "balAfter": 3448082
+        },
+        {
+          "entry": "22:11",
+          "exit": "22:25",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": -10490,
+          "balAfter": 3437592
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "net": 209696,
+      "wins": 9,
+      "losses": 4,
+      "panes": 2,
+      "cap": 20625,
+      "balOpen": 3437592,
+      "balClose": 3647288,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:04",
+          "exit": "09:15",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -16929,
+          "balAfter": 3420663
+        },
+        {
+          "entry": "10:09",
+          "exit": "10:38",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 33361,
+          "balAfter": 3454024
+        },
+        {
+          "entry": "11:16",
+          "exit": "11:46",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 41580,
+          "balAfter": 3495604
+        },
+        {
+          "entry": "12:21",
+          "exit": "12:46",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 23691,
+          "balAfter": 3519295
+        },
+        {
+          "entry": "13:29",
+          "exit": "13:37",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 39646,
+          "balAfter": 3558941
+        },
+        {
+          "entry": "14:30",
+          "exit": "14:51",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 17889,
+          "balAfter": 3576830
+        },
+        {
+          "entry": "15:36",
+          "exit": "15:45",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -13001,
+          "balAfter": 3563829
+        },
+        {
+          "entry": "16:46",
+          "exit": "17:12",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 34327,
+          "balAfter": 3598156
+        },
+        {
+          "entry": "17:48",
+          "exit": "18:01",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -17915,
+          "balAfter": 3580241
+        },
+        {
+          "entry": "18:53",
+          "exit": "19:14",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 16438,
+          "balAfter": 3596679
+        },
+        {
+          "entry": "20:02",
+          "exit": "20:15",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 41580,
+          "balAfter": 3638259
+        },
+        {
+          "entry": "21:05",
+          "exit": "21:23",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -17079,
+          "balAfter": 3621180
+        },
+        {
+          "entry": "22:15",
+          "exit": "22:36",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 26108,
+          "balAfter": 3647288
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "net": 168823,
+      "wins": 6,
+      "losses": 6,
+      "panes": 3,
+      "cap": 21883,
+      "balOpen": 3647288,
+      "balClose": 3816111,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:08",
+          "exit": "09:14",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -11905,
+          "balAfter": 3635383
+        },
+        {
+          "entry": "10:19",
+          "exit": "10:43",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -18741,
+          "balAfter": 3616642
+        },
+        {
+          "entry": "11:29",
+          "exit": "11:47",
+          "side": "BUY",
+          "pane": 3,
+          "pnl": -9471,
+          "balAfter": 3607171
+        },
+        {
+          "entry": "12:38",
+          "exit": "13:03",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 36781,
+          "balAfter": 3643952
+        },
+        {
+          "entry": "13:47",
+          "exit": "13:57",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -7484,
+          "balAfter": 3636468
+        },
+        {
+          "entry": "15:03",
+          "exit": "15:31",
+          "side": "BUY",
+          "pane": 3,
+          "pnl": 24323,
+          "balAfter": 3660791
+        },
+        {
+          "entry": "16:14",
+          "exit": "16:21",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 21950,
+          "balAfter": 3682741
+        },
+        {
+          "entry": "17:24",
+          "exit": "17:37",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 51018,
+          "balAfter": 3733759
+        },
+        {
+          "entry": "18:41",
+          "exit": "19:02",
+          "side": "SELL",
+          "pane": 3,
+          "pnl": -7767,
+          "balAfter": 3725992
+        },
+        {
+          "entry": "19:46",
+          "exit": "20:11",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 48645,
+          "balAfter": 3774637
+        },
+        {
+          "entry": "21:01",
+          "exit": "21:12",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 50425,
+          "balAfter": 3825062
+        },
+        {
+          "entry": "22:11",
+          "exit": "22:40",
+          "side": "BUY",
+          "pane": 3,
+          "pnl": -8951,
+          "balAfter": 3816111
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "net": 140389,
+      "wins": 7,
+      "losses": 4,
+      "panes": 2,
+      "cap": 22896,
+      "balOpen": 3816111,
+      "balClose": 3956500,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:00",
+          "exit": "09:29",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 35485,
+          "balAfter": 3851596
+        },
+        {
+          "entry": "10:20",
+          "exit": "10:47",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 22812,
+          "balAfter": 3874408
+        },
+        {
+          "entry": "11:39",
+          "exit": "12:06",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 31936,
+          "balAfter": 3906344
+        },
+        {
+          "entry": "12:59",
+          "exit": "13:10",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 46131,
+          "balAfter": 3952475
+        },
+        {
+          "entry": "14:17",
+          "exit": "14:47",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 15715,
+          "balAfter": 3968190
+        },
+        {
+          "entry": "15:35",
+          "exit": "16:02",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 20784,
+          "balAfter": 3988974
+        },
+        {
+          "entry": "16:57",
+          "exit": "17:03",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 20784,
+          "balAfter": 4009758
+        },
+        {
+          "entry": "18:18",
+          "exit": "18:39",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": -6783,
+          "balAfter": 4002975
+        },
+        {
+          "entry": "19:33",
+          "exit": "19:51",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -13836,
+          "balAfter": 3989139
+        },
+        {
+          "entry": "20:59",
+          "exit": "21:07",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -12965,
+          "balAfter": 3976174
+        },
+        {
+          "entry": "22:10",
+          "exit": "22:34",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -19674,
+          "balAfter": 3956500
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "net": -56979,
+      "wins": 2,
+      "losses": 11,
+      "panes": 2,
+      "cap": 23739,
+      "balOpen": 3956500,
+      "balClose": 3899521,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:06",
+          "exit": "09:35",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -17455,
+          "balAfter": 3939045
+        },
+        {
+          "entry": "10:10",
+          "exit": "10:40",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": -9653,
+          "balAfter": 3929392
+        },
+        {
+          "entry": "11:15",
+          "exit": "11:29",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -8947,
+          "balAfter": 3920445
+        },
+        {
+          "entry": "12:24",
+          "exit": "12:43",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -17060,
+          "balAfter": 3903385
+        },
+        {
+          "entry": "13:25",
+          "exit": "13:36",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -21274,
+          "balAfter": 3882111
+        },
+        {
+          "entry": "14:35",
+          "exit": "14:52",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": -11742,
+          "balAfter": 3870369
+        },
+        {
+          "entry": "15:39",
+          "exit": "15:49",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 35342,
+          "balAfter": 3905711
+        },
+        {
+          "entry": "16:40",
+          "exit": "17:00",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": -8477,
+          "balAfter": 3897234
+        },
+        {
+          "entry": "17:46",
+          "exit": "18:15",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 55400,
+          "balAfter": 3952634
+        },
+        {
+          "entry": "18:57",
+          "exit": "19:21",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": -7597,
+          "balAfter": 3945037
+        },
+        {
+          "entry": "20:02",
+          "exit": "20:32",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -22295,
+          "balAfter": 3922742
+        },
+        {
+          "entry": "21:07",
+          "exit": "21:29",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -12352,
+          "balAfter": 3910390
+        },
+        {
+          "entry": "22:11",
+          "exit": "22:38",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -10869,
+          "balAfter": 3899521
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "net": 163492,
+      "wins": 8,
+      "losses": 3,
+      "panes": 2,
+      "cap": 23397,
+      "balOpen": 3899521,
+      "balClose": 4063013,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:03",
+          "exit": "09:27",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -20255,
+          "balAfter": 3879266
+        },
+        {
+          "entry": "10:25",
+          "exit": "10:31",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -17403,
+          "balAfter": 3861863
+        },
+        {
+          "entry": "11:40",
+          "exit": "12:04",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 31060,
+          "balAfter": 3892923
+        },
+        {
+          "entry": "13:04",
+          "exit": "13:27",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": -15577,
+          "balAfter": 3877346
+        },
+        {
+          "entry": "14:17",
+          "exit": "14:39",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 26918,
+          "balAfter": 3904264
+        },
+        {
+          "entry": "15:36",
+          "exit": "15:53",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 33130,
+          "balAfter": 3937394
+        },
+        {
+          "entry": "16:57",
+          "exit": "17:12",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 31750,
+          "balAfter": 3969144
+        },
+        {
+          "entry": "18:19",
+          "exit": "18:47",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 30369,
+          "balAfter": 3999513
+        },
+        {
+          "entry": "19:36",
+          "exit": "20:04",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 12424,
+          "balAfter": 4011937
+        },
+        {
+          "entry": "20:51",
+          "exit": "21:15",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 24158,
+          "balAfter": 4036095
+        },
+        {
+          "entry": "22:10",
+          "exit": "22:24",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 26918,
+          "balAfter": 4063013
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "net": -56956,
+      "wins": 3,
+      "losses": 10,
+      "panes": 1,
+      "cap": 24378,
+      "balOpen": 4063013,
+      "balClose": 4006057,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:06",
+          "exit": "09:15",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -22245,
+          "balAfter": 4040768
+        },
+        {
+          "entry": "10:11",
+          "exit": "10:25",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -14953,
+          "balAfter": 4025815
+        },
+        {
+          "entry": "11:16",
+          "exit": "11:25",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -11649,
+          "balAfter": 4014166
+        },
+        {
+          "entry": "12:23",
+          "exit": "12:33",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 16883,
+          "balAfter": 4031049
+        },
+        {
+          "entry": "13:27",
+          "exit": "13:33",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -10392,
+          "balAfter": 4020657
+        },
+        {
+          "entry": "14:35",
+          "exit": "14:56",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -22690,
+          "balAfter": 3997967
+        },
+        {
+          "entry": "15:40",
+          "exit": "15:59",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -11087,
+          "balAfter": 3986880
+        },
+        {
+          "entry": "16:46",
+          "exit": "16:58",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 46428,
+          "balAfter": 4033308
+        },
+        {
+          "entry": "17:46",
+          "exit": "17:52",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -18679,
+          "balAfter": 4014629
+        },
+        {
+          "entry": "18:57",
+          "exit": "19:26",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 45022,
+          "balAfter": 4059651
+        },
+        {
+          "entry": "20:04",
+          "exit": "20:25",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -16162,
+          "balAfter": 4043489
+        },
+        {
+          "entry": "21:07",
+          "exit": "21:16",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -16961,
+          "balAfter": 4026528
+        },
+        {
+          "entry": "22:13",
+          "exit": "22:22",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -20471,
+          "balAfter": 4006057
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "net": 181262,
+      "wins": 7,
+      "losses": 5,
+      "panes": 2,
+      "cap": 24036,
+      "balOpen": 4006057,
+      "balClose": 4187319,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:00",
+          "exit": "09:19",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 54089,
+          "balAfter": 4060146
+        },
+        {
+          "entry": "10:16",
+          "exit": "10:37",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -20204,
+          "balAfter": 4039942
+        },
+        {
+          "entry": "11:27",
+          "exit": "11:45",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 44682,
+          "balAfter": 4084624
+        },
+        {
+          "entry": "12:39",
+          "exit": "13:05",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -16285,
+          "balAfter": 4068339
+        },
+        {
+          "entry": "13:49",
+          "exit": "14:11",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 18226,
+          "balAfter": 4086565
+        },
+        {
+          "entry": "15:01",
+          "exit": "15:31",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": -16213,
+          "balAfter": 4070352
+        },
+        {
+          "entry": "16:13",
+          "exit": "16:26",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 57028,
+          "balAfter": 4127380
+        },
+        {
+          "entry": "17:24",
+          "exit": "17:45",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": -19888,
+          "balAfter": 4107492
+        },
+        {
+          "entry": "18:38",
+          "exit": "18:52",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -10125,
+          "balAfter": 4097367
+        },
+        {
+          "entry": "19:53",
+          "exit": "20:08",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 24693,
+          "balAfter": 4122060
+        },
+        {
+          "entry": "21:05",
+          "exit": "21:17",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 24105,
+          "balAfter": 4146165
+        },
+        {
+          "entry": "22:15",
+          "exit": "22:28",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 41154,
+          "balAfter": 4187319
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "net": -54798,
+      "wins": 3,
+      "losses": 6,
+      "panes": 2,
+      "cap": 25123,
+      "balOpen": 4187319,
+      "balClose": 4132521,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:01",
+          "exit": "09:25",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -18245,
+          "balAfter": 4169074
+        },
+        {
+          "entry": "10:40",
+          "exit": "10:56",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 9626,
+          "balAfter": 4178700
+        },
+        {
+          "entry": "12:18",
+          "exit": "12:46",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 2491,
+          "balAfter": 4181191
+        },
+        {
+          "entry": "13:58",
+          "exit": "14:09",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": -8278,
+          "balAfter": 4172913
+        },
+        {
+          "entry": "15:35",
+          "exit": "15:42",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -9402,
+          "balAfter": 4163511
+        },
+        {
+          "entry": "17:21",
+          "exit": "17:39",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -14851,
+          "balAfter": 4148660
+        },
+        {
+          "entry": "18:52",
+          "exit": "19:19",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -12440,
+          "balAfter": 4136220
+        },
+        {
+          "entry": "20:34",
+          "exit": "20:59",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 6002,
+          "balAfter": 4142222
+        },
+        {
+          "entry": "22:13",
+          "exit": "22:24",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -9701,
+          "balAfter": 4132521
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "net": 85300,
+      "wins": 6,
+      "losses": 5,
+      "panes": 3,
+      "cap": 24795,
+      "balOpen": 4132521,
+      "balClose": 4217821,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:02",
+          "exit": "09:29",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 22967,
+          "balAfter": 4155488
+        },
+        {
+          "entry": "10:26",
+          "exit": "10:50",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 44368,
+          "balAfter": 4199856
+        },
+        {
+          "entry": "11:43",
+          "exit": "12:00",
+          "side": "BUY",
+          "pane": 3,
+          "pnl": 16703,
+          "balAfter": 4216559
+        },
+        {
+          "entry": "13:01",
+          "exit": "13:20",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -22838,
+          "balAfter": 4193721
+        },
+        {
+          "entry": "14:17",
+          "exit": "14:40",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -15715,
+          "balAfter": 4178006
+        },
+        {
+          "entry": "15:43",
+          "exit": "16:09",
+          "side": "BUY",
+          "pane": 3,
+          "pnl": -24131,
+          "balAfter": 4153875
+        },
+        {
+          "entry": "16:54",
+          "exit": "17:05",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 43324,
+          "balAfter": 4197199
+        },
+        {
+          "entry": "18:16",
+          "exit": "18:24",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": -17739,
+          "balAfter": 4179460
+        },
+        {
+          "entry": "19:36",
+          "exit": "19:57",
+          "side": "SELL",
+          "pane": 3,
+          "pnl": -23753,
+          "balAfter": 4155707
+        },
+        {
+          "entry": "20:58",
+          "exit": "21:07",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 50109,
+          "balAfter": 4205816
+        },
+        {
+          "entry": "22:16",
+          "exit": "22:43",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 12005,
+          "balAfter": 4217821
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "net": 126173,
+      "wins": 7,
+      "losses": 2,
+      "panes": 1,
+      "cap": 25306,
+      "balOpen": 4217821,
+      "balClose": 4343994,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:06",
+          "exit": "09:29",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -13796,
+          "balAfter": 4204025
+        },
+        {
+          "entry": "10:44",
+          "exit": "10:51",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 31062,
+          "balAfter": 4235087
+        },
+        {
+          "entry": "12:19",
+          "exit": "12:28",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 30408,
+          "balAfter": 4265495
+        },
+        {
+          "entry": "14:01",
+          "exit": "14:14",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 15368,
+          "balAfter": 4280863
+        },
+        {
+          "entry": "15:37",
+          "exit": "15:59",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 25504,
+          "balAfter": 4306367
+        },
+        {
+          "entry": "17:15",
+          "exit": "17:24",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 11444,
+          "balAfter": 4317811
+        },
+        {
+          "entry": "18:59",
+          "exit": "19:06",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 24523,
+          "balAfter": 4342334
+        },
+        {
+          "entry": "20:38",
+          "exit": "21:02",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -25152,
+          "balAfter": 4317182
+        },
+        {
+          "entry": "22:13",
+          "exit": "22:43",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 26812,
+          "balAfter": 4343994
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "net": 202587,
+      "wins": 7,
+      "losses": 2,
+      "panes": 1,
+      "cap": 26063,
+      "balOpen": 4343994,
+      "balClose": 4546581,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:06",
+          "exit": "09:29",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 54292,
+          "balAfter": 4398286
+        },
+        {
+          "entry": "10:45",
+          "exit": "10:52",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 43950,
+          "balAfter": 4442236
+        },
+        {
+          "entry": "12:17",
+          "exit": "12:37",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 19821,
+          "balAfter": 4462057
+        },
+        {
+          "entry": "14:00",
+          "exit": "14:30",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 31885,
+          "balAfter": 4493942
+        },
+        {
+          "entry": "15:38",
+          "exit": "16:05",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -9048,
+          "balAfter": 4484894
+        },
+        {
+          "entry": "17:16",
+          "exit": "17:34",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 48259,
+          "balAfter": 4533153
+        },
+        {
+          "entry": "18:54",
+          "exit": "19:15",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 16374,
+          "balAfter": 4549527
+        },
+        {
+          "entry": "20:36",
+          "exit": "21:04",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -20181,
+          "balAfter": 4529346
+        },
+        {
+          "entry": "22:11",
+          "exit": "22:36",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 17235,
+          "balAfter": 4546581
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "net": -52484,
+      "wins": 2,
+      "losses": 10,
+      "panes": 2,
+      "cap": 27279,
+      "balOpen": 4546581,
+      "balClose": 4494097,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:03",
+          "exit": "09:20",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -12569,
+          "balAfter": 4534012
+        },
+        {
+          "entry": "10:13",
+          "exit": "10:43",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -22273,
+          "balAfter": 4511739
+        },
+        {
+          "entry": "11:31",
+          "exit": "11:55",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -8755,
+          "balAfter": 4502984
+        },
+        {
+          "entry": "12:37",
+          "exit": "13:05",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -20361,
+          "balAfter": 4482623
+        },
+        {
+          "entry": "13:47",
+          "exit": "14:07",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -17066,
+          "balAfter": 4465557
+        },
+        {
+          "entry": "15:05",
+          "exit": "15:33",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 59185,
+          "balAfter": 4524742
+        },
+        {
+          "entry": "16:16",
+          "exit": "16:38",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -15997,
+          "balAfter": 4508745
+        },
+        {
+          "entry": "17:27",
+          "exit": "17:57",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -16777,
+          "balAfter": 4491968
+        },
+        {
+          "entry": "18:39",
+          "exit": "19:05",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -26519,
+          "balAfter": 4465449
+        },
+        {
+          "entry": "19:49",
+          "exit": "20:15",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 68019,
+          "balAfter": 4533468
+        },
+        {
+          "entry": "21:04",
+          "exit": "21:12",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -22960,
+          "balAfter": 4510508
+        },
+        {
+          "entry": "22:10",
+          "exit": "22:16",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -16411,
+          "balAfter": 4494097
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "net": 231021,
+      "wins": 6,
+      "losses": 3,
+      "panes": 2,
+      "cap": 26964,
+      "balOpen": 4494097,
+      "balClose": 4725118,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:02",
+          "exit": "09:30",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 39275,
+          "balAfter": 4533372
+        },
+        {
+          "entry": "10:39",
+          "exit": "11:03",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -22184,
+          "balAfter": 4511188
+        },
+        {
+          "entry": "12:19",
+          "exit": "12:25",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 60813,
+          "balAfter": 4572001
+        },
+        {
+          "entry": "14:02",
+          "exit": "14:17",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -25931,
+          "balAfter": 4546070
+        },
+        {
+          "entry": "15:37",
+          "exit": "15:45",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 57012,
+          "balAfter": 4603082
+        },
+        {
+          "entry": "17:19",
+          "exit": "17:35",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 55745,
+          "balAfter": 4658827
+        },
+        {
+          "entry": "19:00",
+          "exit": "19:25",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 49410,
+          "balAfter": 4708237
+        },
+        {
+          "entry": "20:33",
+          "exit": "20:43",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 26606,
+          "balAfter": 4734843
+        },
+        {
+          "entry": "22:18",
+          "exit": "22:26",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -9725,
+          "balAfter": 4725118
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "net": -67740,
+      "wins": 2,
+      "losses": 10,
+      "panes": 1,
+      "cap": 28350,
+      "balOpen": 4725118,
+      "balClose": 4657378,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:02",
+          "exit": "09:26",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -20528,
+          "balAfter": 4704590
+        },
+        {
+          "entry": "10:18",
+          "exit": "10:47",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -13338,
+          "balAfter": 4691252
+        },
+        {
+          "entry": "11:28",
+          "exit": "11:51",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -14983,
+          "balAfter": 4676269
+        },
+        {
+          "entry": "12:39",
+          "exit": "12:58",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -23582,
+          "balAfter": 4652687
+        },
+        {
+          "entry": "13:48",
+          "exit": "14:06",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -12921,
+          "balAfter": 4639766
+        },
+        {
+          "entry": "15:00",
+          "exit": "15:27",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 44577,
+          "balAfter": 4684343
+        },
+        {
+          "entry": "16:10",
+          "exit": "16:34",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -24976,
+          "balAfter": 4659367
+        },
+        {
+          "entry": "17:22",
+          "exit": "17:30",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 70708,
+          "balAfter": 4730075
+        },
+        {
+          "entry": "18:34",
+          "exit": "18:45",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -24895,
+          "balAfter": 4705180
+        },
+        {
+          "entry": "19:46",
+          "exit": "19:53",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -25814,
+          "balAfter": 4679366
+        },
+        {
+          "entry": "21:06",
+          "exit": "21:17",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -11068,
+          "balAfter": 4668298
+        },
+        {
+          "entry": "22:11",
+          "exit": "22:41",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -10920,
+          "balAfter": 4657378
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "net": 199033,
+      "wins": 10,
+      "losses": 3,
+      "panes": 2,
+      "cap": 27944,
+      "balOpen": 4657378,
+      "balClose": 4856411,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:01",
+          "exit": "09:21",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 41714,
+          "balAfter": 4699092
+        },
+        {
+          "entry": "10:07",
+          "exit": "10:31",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": -11207,
+          "balAfter": 4687885
+        },
+        {
+          "entry": "11:15",
+          "exit": "11:41",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 17667,
+          "balAfter": 4705552
+        },
+        {
+          "entry": "12:23",
+          "exit": "12:38",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 9815,
+          "balAfter": 4715367
+        },
+        {
+          "entry": "13:27",
+          "exit": "13:36",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 24538,
+          "balAfter": 4739905
+        },
+        {
+          "entry": "14:37",
+          "exit": "14:43",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 39260,
+          "balAfter": 4779165
+        },
+        {
+          "entry": "15:35",
+          "exit": "15:43",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -26053,
+          "balAfter": 4753112
+        },
+        {
+          "entry": "16:41",
+          "exit": "17:05",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 8833,
+          "balAfter": 4761945
+        },
+        {
+          "entry": "17:53",
+          "exit": "18:20",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 14723,
+          "balAfter": 4776668
+        },
+        {
+          "entry": "18:53",
+          "exit": "19:11",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 13250,
+          "balAfter": 4789918
+        },
+        {
+          "entry": "20:05",
+          "exit": "20:28",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 28464,
+          "balAfter": 4818382
+        },
+        {
+          "entry": "21:04",
+          "exit": "21:22",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 48094,
+          "balAfter": 4866476
+        },
+        {
+          "entry": "22:10",
+          "exit": "22:28",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -10065,
+          "balAfter": 4856411
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "net": 135058,
+      "wins": 9,
+      "losses": 3,
+      "panes": 2,
+      "cap": 29138,
+      "balOpen": 4856411,
+      "balClose": 4991469,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:03",
+          "exit": "09:12",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -28388,
+          "balAfter": 4828023
+        },
+        {
+          "entry": "10:13",
+          "exit": "10:36",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -11123,
+          "balAfter": 4816900
+        },
+        {
+          "entry": "11:28",
+          "exit": "11:42",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 15584,
+          "balAfter": 4832484
+        },
+        {
+          "entry": "12:35",
+          "exit": "12:49",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 16671,
+          "balAfter": 4849155
+        },
+        {
+          "entry": "13:54",
+          "exit": "14:21",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 27905,
+          "balAfter": 4877060
+        },
+        {
+          "entry": "15:01",
+          "exit": "15:12",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 28630,
+          "balAfter": 4905690
+        },
+        {
+          "entry": "16:11",
+          "exit": "16:25",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 11597,
+          "balAfter": 4917287
+        },
+        {
+          "entry": "17:24",
+          "exit": "17:38",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 24644,
+          "balAfter": 4941931
+        },
+        {
+          "entry": "18:34",
+          "exit": "19:02",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": -25117,
+          "balAfter": 4916814
+        },
+        {
+          "entry": "19:48",
+          "exit": "20:01",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 35153,
+          "balAfter": 4951967
+        },
+        {
+          "entry": "21:06",
+          "exit": "21:21",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 27543,
+          "balAfter": 4979510
+        },
+        {
+          "entry": "22:12",
+          "exit": "22:23",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 11959,
+          "balAfter": 4991469
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "net": -51796,
+      "wins": 3,
+      "losses": 7,
+      "panes": 3,
+      "cap": 29948,
+      "balOpen": 4991469,
+      "balClose": 4939673,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:04",
+          "exit": "09:27",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -12381,
+          "balAfter": 4979088
+        },
+        {
+          "entry": "10:35",
+          "exit": "10:43",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -29219,
+          "balAfter": 4949869
+        },
+        {
+          "entry": "11:56",
+          "exit": "12:21",
+          "side": "SELL",
+          "pane": 3,
+          "pnl": -14595,
+          "balAfter": 4935274
+        },
+        {
+          "entry": "13:24",
+          "exit": "13:33",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -26891,
+          "balAfter": 4908383
+        },
+        {
+          "entry": "14:56",
+          "exit": "15:13",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": -14504,
+          "balAfter": 4893879
+        },
+        {
+          "entry": "16:25",
+          "exit": "16:52",
+          "side": "SELL",
+          "pane": 3,
+          "pnl": 14928,
+          "balAfter": 4908807
+        },
+        {
+          "entry": "17:52",
+          "exit": "18:02",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -23897,
+          "balAfter": 4884910
+        },
+        {
+          "entry": "19:22",
+          "exit": "19:40",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 31066,
+          "balAfter": 4915976
+        },
+        {
+          "entry": "20:49",
+          "exit": "21:03",
+          "side": "BUY",
+          "pane": 3,
+          "pnl": 33084,
+          "balAfter": 4949060
+        },
+        {
+          "entry": "22:11",
+          "exit": "22:37",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -9387,
+          "balAfter": 4939673
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "net": 174154,
+      "wins": 8,
+      "losses": 2,
+      "panes": 2,
+      "cap": 29638,
+      "balOpen": 4939673,
+      "balClose": 5113827,
+      "existing": false,
+      "trades": [
+        {
+          "entry": "09:07",
+          "exit": "09:22",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 17574,
+          "balAfter": 4957247
+        },
+        {
+          "entry": "10:33",
+          "exit": "10:42",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 35636,
+          "balAfter": 4992883
+        },
+        {
+          "entry": "12:00",
+          "exit": "12:09",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 19039,
+          "balAfter": 5011922
+        },
+        {
+          "entry": "13:28",
+          "exit": "13:53",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 41006,
+          "balAfter": 5052928
+        },
+        {
+          "entry": "14:54",
+          "exit": "15:17",
+          "side": "BUY",
+          "pane": 1,
+          "pnl": 41494,
+          "balAfter": 5094422
+        },
+        {
+          "entry": "16:18",
+          "exit": "16:25",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": 20991,
+          "balAfter": 5115413
+        },
+        {
+          "entry": "17:46",
+          "exit": "17:59",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": -16472,
+          "balAfter": 5098941
+        },
+        {
+          "entry": "19:15",
+          "exit": "19:27",
+          "side": "SELL",
+          "pane": 2,
+          "pnl": 13669,
+          "balAfter": 5112610
+        },
+        {
+          "entry": "20:47",
+          "exit": "21:09",
+          "side": "SELL",
+          "pane": 1,
+          "pnl": 27825,
+          "balAfter": 5140435
+        },
+        {
+          "entry": "22:16",
+          "exit": "22:22",
+          "side": "BUY",
+          "pane": 2,
+          "pnl": -26608,
+          "balAfter": 5113827
+        }
+      ]
+    }
+  ],
+  "mainOpeningBalance": 530677392,
+  "mainClosingBalance": 712540075
+}

@@ -234,7 +234,7 @@
   <header class="panel">
     <div class="brand">
       <div class="core"></div>
-      <div><div class="t1">CASH SYSTEM</div><div class="t2">AUTONOMOUS EXECUTION · AI CORE</div></div>
+      <div><div class="t1">CASH SYSTEM</div><div class="t2">SIMULATION · 創作設定</div></div>
     </div>
     <div class="hmid">
       <div class="live" id="liveTag"><i></i><span>LIVE</span></div>
@@ -757,10 +757,10 @@ function renderCalendar(){
   for(let num=1;num<=new Date(year,month,0).getDate();num++){
     const date=`${year}-${pad(month)}-${pad(num)}`,day=DAYS.find(d=>d.date===date);
     const weekend=[0,6].includes(new Date(year,month-1,num).getDay());
-    const available=Boolean(day)||(weekend&&date>=DAYS[0].date&&date<=DAYS.at(-1).date.slice(0,7)+'-31');
+    const available=date>=DAYS[0].date&&date<=DAYS.at(-1).date.slice(0,7)+'-31';
     const b=document.createElement('button');b.type='button';b.className='cal-day'+(day?(day.net>=0?' profit':' loss'):'');b.disabled=!available;
-    b.setAttribute('aria-pressed',String(date===current.date));b.setAttribute('aria-label',`${month}月${num}日 ${day?yenS(day.net):weekend?'休場':'データなし'}`);
-    b.innerHTML=`${num}<small>${day?`<span class="desktop-amount">${yenS(day.net)}</span><span class="mobile-amount">${day.net<0?'−':'+'}${(Math.abs(day.net)/10000).toFixed(2)}万</span>`:weekend?'休場':'—'}</small>`;
+    b.setAttribute('aria-pressed',String(date===current.date));b.setAttribute('aria-label',`${month}月${num}日 ${day?yenS(day.net):available||weekend?'休場':'データなし'}`);
+    b.innerHTML=`${num}<small>${day?`<span class="desktop-amount">${yenS(day.net)}</span><span class="mobile-amount">${day.net<0?'−':'+'}${(Math.abs(day.net)/10000).toFixed(2)}万</span>`:available||weekend?'休場':'—'}</small>`;
     b.onclick=()=>selectDate(date);cal.appendChild(b);
   }
   renderSchedule(current);
