@@ -81,6 +81,9 @@ header h1{font-size:15px;font-weight:700;letter-spacing:.02em}
 .acctbar{padding:12px 14px 0}
 .acctbar .seg{width:100%}
 .acctbar .seg button{flex:1;padding:7px 0;font-size:12px}
+.acctbar .lvrow{display:flex;align-items:center;gap:10px;margin-top:8px}
+.acctbar .lvk{font-size:11px;font-weight:600;color:var(--dim);white-space:nowrap}
+.acctbar .lvrow .seg{width:auto;flex:1}
 .summary{padding:12px 14px 16px}
 .summary .lb{font-size:10.5px;font-weight:600;letter-spacing:.08em;color:var(--dim);text-transform:uppercase}
 .summary .bal{font-size:clamp(28px,8.4vw,40px);font-weight:700;letter-spacing:-.02em;line-height:1.1;margin:4px 0 0}
@@ -288,6 +291,10 @@ body.portrait header{top:0}
 <div class="wrap">
 
   <div class="card" style="margin-bottom:12px">
+    <div class="acctbar" id="acctBar" hidden><!-- 2つの自動ツールの口座の時だけ出す（jiseki.js） -->
+      <div class="seg" id="segTool" role="group" aria-label="ツール"></div>
+      <div class="lvrow"><span class="lvk">リスクレベル</span><div class="seg" id="segLv" role="group" aria-label="リスクレベル"></div></div>
+    </div>
     <div class="acap" id="acctCap" hidden></div>
     <div class="summary">
       <div class="lb" id="balanceLabel">残高</div>
@@ -412,6 +419,7 @@ body.portrait header{top:0}
 <script src="history.js"></script>
 <script src="samples.js"></script>
 <script src="apexgrid.js"></script><!-- 3つ目の口座＝ApexGrid（バックテスト）。build_apexgrid.py が作る。無くても他の口座は動く -->
+<script src="jiseki.js"></script><!-- 2つの自動ツール（ビットコイン・ゴトー日）のバックテスト6口座。build_jiseki.py が作る。無くても他の口座は動く -->
 <script>
 'use strict';
 
@@ -481,6 +489,7 @@ function pickAccount(){
   }).sort((a,b)=>a.out-b.out);
 }
 function asOfDate(){
+  if(ACCT&&ACCT.asofFixed) return new Date(ACCT.asofFixed+'T23:59:59');   // 期間の決まった口座（2つの自動ツール）は、データの終わりの日を「今日」にする
   if(/^\d{4}-\d\d-\d\d$/.test(CFG.asof))return new Date(CFG.asof+'T23:59:59');
   const date=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Tokyo'});
   return new Date(date+'T23:59:59');
@@ -566,7 +575,7 @@ function renderHead(){
   $('depositLegend').hidden=profit;
   $('netPct').hidden=profit;
   $('segMoney').closest('.sec').hidden=profit;
-  $('dd').closest('.card').hidden=profit;
+  $('dd').closest('.card').hidden=profit||!!ACCT.hideDd;
 
   $('bal').innerHTML = '<span class="cur">¥</span>'+nf.format(STAT.bal);
   const n=$('net'); n.textContent=money(STAT.net,true)+(CFG.money==='pct'?'':'円'); n.className='net num '+cls(STAT.net);
@@ -588,7 +597,7 @@ function renderHead(){
     ['PF（損益比）', STAT.pf.toFixed(2), Math.min(1,(STAT.pf-1)/1.2), '', ''],
     ['平均利益', money(STAT.avgW), 0, 'pos', ''],
     ['平均損失', money(-STAT.avgL), 0, 'neg', ''],
-    [profit?'利益の最大減少':'最大の落ち込み', profit?'−'+yen(STAT.dd):'−'+pct(STAT.ddp,1), 0, 'neg', '', STAT.hasEq?'含み損込み':''],
+    ACCT.hideDd? ['いちばん大きい利益', money(STAT.max,true), 0, 'pos', ''] : [profit?'利益の最大減少':'最大の落ち込み', profit?'−'+yen(STAT.dd):'−'+pct(STAT.ddp,1), 0, 'neg', '', STAT.hasEq?'含み損込み':''],
   ];
   $('kpis').innerHTML = k.map(([a,b,bar,c,bc,note])=>  // 10文字以上の値（−2,871,523 など）は少し小さく＝スマホ幅で3列からはみ出さない
     '<div class="kpi"><div class="k">'+a+'</div><div class="v num '+c+(b.replace(/<[^>]*>/g,'').length>=10?' long':'')+'">'+b+'</div>'+
@@ -612,7 +621,7 @@ function renderDetail(){
     ['1回に賭けている額', pct(STAT.riskAvg,2)+'<span class="note">平均損失 ÷ そのときの残高</span>'],
     ['リカバリーファクター', STAT.rf.toFixed(2)+'<span class="note">増えた額 ÷ 最大の落ち込み</span>'],
   ];
-  el.innerHTML = rows.filter(([k])=>!ACCT.profitOnly||!['1回に賭けている額','リカバリーファクター'].includes(k)).map(([k,v])=>'<div class="k">'+k+'</div><div class="v num">'+v+'</div>').join('');
+  el.innerHTML = rows.filter(([k])=>!(ACCT.profitOnly||ACCT.hideDd)||!['1回に賭けている額','リカバリーファクター'].includes(k)).map(([k,v])=>'<div class="k">'+k+'</div><div class="v num">'+v+'</div>').join('');
 }
 
 /* ═════════ 5. Canvas 共通 ═════════ */
@@ -857,7 +866,7 @@ function drawCal(){
 }
 function calUnit(mx){
   // 桁が多いとマスからはみ出すので、単位はその月に合わせて決めて、名前はマスの外に出す
-  if(!['main','apex'].includes(CFG.acct)) return {div:1, dec:0, lab:'円',full:true};
+  if(!['main','apex'].includes(CFG.acct)&&!(ACCT&&ACCT.calShort)) return {div:1, dec:0, lab:'円',full:true};
   if(CFG.money==='pct') return {div:1, dec:2, lab:'％'};
   if(mx>=1e8) return {div:1e8, dec:2, lab:'億円'};
   if(mx>=1e6) return {div:1e4, dec:0, lab:'万円'};
@@ -900,8 +909,9 @@ let diBars=[];
 function distData(){
   const k=CFG.dist, all24=!!(ACCT&&ACCT.hours24);     // 24時間・土曜の朝まで取引がある口座（ApexGrid）
   if(k==='dow'){
-    const a=(all24?[1,2,3,4,5,6]:[1,2,3,4,5]).map(i=>({lab:WD[i]+'曜',pnl:0,n:0,w:0}));
-    for(const r of VIEW){ const i=r.out.getDay()-1; if(i<0||i>=a.length) continue;
+    const d7=!!(ACCT&&ACCT.days7);
+    const a=(d7?[1,2,3,4,5,6,0]:all24?[1,2,3,4,5,6]:[1,2,3,4,5]).map(i=>({lab:WD[i]+'曜',pnl:0,n:0,w:0}));
+    for(const r of VIEW){ const i=d7?(r.out.getDay()+6)%7:r.out.getDay()-1; if(i<0||i>=a.length) continue;
       a[i].pnl+=r.pnl; a[i].n++; if(r.pnl>=0)a[i].w++; }
     return a;
   }
@@ -1034,7 +1044,7 @@ function needTwo(){
   const t=document.createElement('table'); t.className='tr';
   t.style.cssText='position:absolute;left:0;top:0;visibility:hidden;width:'+w+'px';
   t.innerHTML='<tbody><tr><td class="tm num">00:00</td><td><span class="side B">買</span></td>'+
-    '<td class="ch3">'+longest(r=>chName(r.ch))+'</td><td class="num">'+longest(lotTxt)+'</td>'+
+    '<td class="ch3">'+longest(r=>chName(r.ch))+'</td>'+(ACCT.noLots?'':'<td class="num">'+longest(lotTxt)+'</td>')+
     '<td class="hold num">'+longest(r=>holdTxt(r.hold))+'</td><td class="pl num">'+longest(r=>money(r.pnl,true))+'</td>'+
     '<td class="balc num">'+longest(r=>nf.format(r.bal))+'</td></tr></tbody>';
   body.appendChild(t); const over=t.offsetWidth>w; t.remove();
@@ -1045,7 +1055,7 @@ function rowHTML(r,slim){
   const side='<td><span class="side '+(r.side?'S':'B')+'">'+(r.side?'売':'買')+'</span></td>';
   if(HTWO && !slim) return '<tr>'+
       '<td class="tm num">'+hm(r.out)+'</td>'+side+
-      '<td class="mid"><span class="ch3">'+chName(r.ch)+'</span><span class="lotn num">'+lotTxt(r)+'</span>'+
+      '<td class="mid"><span class="ch3">'+chName(r.ch)+'</span>'+(ACCT.noLots?'':'<span class="lotn num">'+lotTxt(r)+'</span>')+
         '<span class="sub hold num">'+holdTxt(r.hold)+'</span></td>'+
       '<td><span class="pl num '+c+'">'+money(r.pnl,true)+'</span><span class="sub balc num">'+nf.format(r.bal)+'</span></td>'+
     '</tr>';
@@ -1053,7 +1063,7 @@ function rowHTML(r,slim){
     '<td class="tm num">'+hm(r.out)+'</td>'+
     (slim?'':side+
       '<td class="ch3">'+chName(r.ch)+'</td>'+
-      '<td class="num" style="color:var(--dim)">'+lotTxt(r)+'</td>'+
+      (ACCT.noLots?'':'<td class="num" style="color:var(--dim)">'+lotTxt(r)+'</td>')+
       '<td class="hold num">'+holdTxt(r.hold)+'</td>')+
     '<td class="pl num '+c+'">'+money(r.pnl,true)+'</td>'+
     '<td class="balc num">'+nf.format(r.bal)+'</td>'+
@@ -1140,6 +1150,9 @@ function renderAll(){
 }
 function syncCfg(){
   $('accountSelect').value=CFG.acct;
+  const tl=!!(ACCT&&ACCT.tool);   // 2つの自動ツールの口座だけ: 上の切りかえを出す・設定の中の日付と読み込みは隠す（期間が決まっていて使わないため）
+  $('acctBar').hidden=!tl; $('asOfDate').closest('.sec').hidden=tl; $('fileIn').closest('.sec').hidden=tl;
+  if(tl) [['segTool','tool'],['segLv','lv']].forEach(([id,k])=>[...$(id).children].forEach(c=>c.classList.toggle('on',c.dataset.v===ACCT[k])));
   const date=asOfDate();$('asOfDate').value=date.getFullYear()+'-'+two(date.getMonth()+1)+'-'+two(date.getDate());
   $('asOfCaption').textContent=ymd(date)+' までの決済済み取引を表示';
   const hidden=ALL.length-VIEW.length;
@@ -1175,6 +1188,13 @@ function boot(){
   seg($('segCols'),[['full','全部'],['slim','損益と残高だけ']],'cols',()=>renderHist(true));
   seg($('segTheme'),[['light','ライト'],['dark','ダーク'],['auto','端末に合わせる']],'theme',applyTheme);
   seg($('tabs'),[['chart','成績'],['hist','取引履歴']],'tab',applyTab);
+  $('segTool').innerHTML=[['btc','ビットコイン自動ツール'],['goto','ゴトー日自動ツール']].map(([v,l])=>'<button data-v="'+v+'">'+l+'</button>').join('');
+  $('segLv').innerHTML=[['hi','高'],['mid','中'],['lo','低']].map(([v,l])=>'<button data-v="'+v+'">'+l+'</button>').join('');
+  $('segTool').onclick=e=>{ const b=e.target.closest('button'); if(!b) return;
+    CFG.acct=b.dataset.v+'-'+((ACCT&&ACCT.lv)||'hi'); save(); renderAll(); };
+  $('segLv').onclick=e=>{ const b=e.target.closest('button'); if(!b) return;
+    const keep=[calY,calM]; CFG.acct=((ACCT&&ACCT.tool)||'btc')+'-'+b.dataset.v; save(); renderAll();
+    if(keep[0]!=null&&calBounds()){ const bd=calBounds(), c=keep[0]*12+keep[1]; if(c>=bd.lo&&c<=bd.hi){ calY=keep[0]; calM=keep[1]; drawCal(); } } };
   renderHRange(); syncFilt();
   applyTab();
 

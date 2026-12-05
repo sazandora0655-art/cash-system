@@ -49,7 +49,8 @@ for f in index.html history.js build_history.py samples.js build_samples.py READ
 done
 # 3つ目の口座＝ApexGrid（バックテスト）。apexgrid.js は build_apexgrid.py で作ってあるものをそのまま上げる
 # （元データは システム関連/20_ApexGrid… にあり、ここでは作り直さない。更新のしかたは history/README.md）
-for f in apexgrid.js build_apexgrid.py apexgrid_extra.py; do
+# 2つの自動ツール（バックテスト6口座）＝ jiseki.js も同じ（build_jiseki.py で作ってあるものを上げる。元データは システム関連/10_不労所得サロン/実績表_2つの自動ツール_2026-12）
+for f in apexgrid.js build_apexgrid.py apexgrid_extra.py jiseki.js build_jiseki.py; do
   if [ -f "$SRC/history/$f" ]; then copy "$SRC/history/$f" "$DST/history/$f"; fi
 done
 

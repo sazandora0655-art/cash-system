@@ -24,7 +24,8 @@ foreach ($f in @("index.html", "history.js", "build_history.py", "samples.js", "
 }
 # 3つ目の口座＝ApexGrid（バックテスト）。apexgrid.js は build_apexgrid.py で作ってあるものをそのまま上げる
 # （元データは システム関連/20_ApexGrid… にあり、ここでは作り直さない。更新のしかたは history/README.md）
-foreach ($f in @("apexgrid.js", "build_apexgrid.py", "apexgrid_extra.py")) {
+# 2つの自動ツール（バックテスト6口座）＝ jiseki.js も同じ（build_jiseki.py で作ってあるものを上げる。元データは システム関連/10_不労所得サロン/実績表_2つの自動ツール_2026-12）
+foreach ($f in @("apexgrid.js", "build_apexgrid.py", "apexgrid_extra.py", "jiseki.js", "build_jiseki.py")) {
   if (Test-Path (Join-Path $src "history\$f")) { Copy-Item -Force (Join-Path $src "history\$f") (Join-Path $dst "history\$f") }
 }
 Push-Location $dst
